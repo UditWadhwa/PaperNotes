@@ -1,0 +1,23 @@
+# Android Studio / Gradle
+*.iml
+.gradle/
+local.properties
+build/
+captures/
+
+# IDE
+.idea/
+.vscode/
+
+# Build outputs
+*.apk
+*.aab
+
+# Keystores (NEVER commit)
+*.jks
+*.keystore
+
+# Model assets — large, regenerate via scripts/fetch-and-convert-model.sh
+app/src/main/assets/models/*.onnx
+app/src/main/assets/models/tokenizer.json
+app/src/main/assets/models/preprocessor_config.json
